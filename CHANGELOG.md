@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+### Fixed
+
+- **`listAutomations` returns the automations instead of `undefined`.** Automations 2.0 `GET /automations` nests its collection under `automationsnew`. The handler now reads that key and falls back to `automations`. Confirmed against the live FUB API on 2026-07-11 with a registered system. `listAutomationsPeople` was already correct.
+
 ## v2.0.0 — 2026-10-31
 
 The biggest release so far. One click now gives you your own server for

@@ -517,9 +517,12 @@ Once connected, just talk to your AI tool normally. Here are some things you can
 | `updateActionPlanPerson` | Update action plan status for a contact |
 
 ### Automations (6 tools)
+
+> **Automations 2.0 only, and registered-system only.** These tools target FUB's [Automations 2.0 API](https://docs.followupboss.com/reference/automations). They need `FUB_SYSTEM` + `FUB_SYSTEM_KEY`, and the account must be on Automations 2.0. Without those credentials the MCP refuses the call before it is sent. Register your own system at https://apps.followupboss.com/system-registration. See the warning near the top of this README before setting these.
+
 | Tool | Description |
 |------|-------------|
-| `listAutomations` | List all automations |
+| `listAutomations` | List all Automations 2.0 automations |
 | `getAutomation` | Get an automation by ID |
 | `listAutomationsPeople` | List people in automations |
 | `getAutomationPerson` | Get automation-person entry |
